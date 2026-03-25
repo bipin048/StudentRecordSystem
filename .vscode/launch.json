@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "StudentRecordSystem (web)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build StudentRecordSystem",
+      "program": "${workspaceFolder}/StudentRecordSystem/bin/Debug/net8.0/StudentRecordSystem.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/StudentRecordSystem",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://127.0.0.1:5070"
+      }
+    }
+  ]
+}

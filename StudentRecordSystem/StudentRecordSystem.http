@@ -1,0 +1,57 @@
+@host = http://127.0.0.1:5070
+
+### List courses (classroom-style CourseController)
+GET {{host}}/api/Course
+
+### Add course
+POST {{host}}/api/Course
+Content-Type: application/json
+
+{
+  "name": "BSc IT",
+  "durationYears": 4
+}
+
+### List students
+GET {{host}}/api/students
+
+### Student by id
+GET {{host}}/api/students/1
+
+### Courses for student
+GET {{host}}/api/students/1/courses
+
+### Create student
+POST {{host}}/api/students
+Content-Type: application/json
+
+{
+  "firstName": "Ada",
+  "lastName": "Lovelace",
+  "dateOfBirth": "1815-12-10",
+  "phone": "+44-000",
+  "email": "ada@example.com"
+}
+
+### Bulk students
+POST {{host}}/api/students/bulk
+Content-Type: application/json
+
+[
+  {
+    "firstName": "Alan",
+    "lastName": "Turing",
+    "dateOfBirth": "1912-06-23",
+    "phone": "+44-001",
+    "email": "alan@example.com"
+  }
+]
+
+### With courses
+GET {{host}}/api/students/with-courses
+
+### Count
+GET {{host}}/api/students/count
+
+### Full details
+GET {{host}}/api/students/full-details
